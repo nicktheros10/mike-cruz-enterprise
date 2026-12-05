@@ -45,19 +45,18 @@
       trigger.setAttribute("aria-expanded", "false");
     }
 
-    // Mouse: hover opens on desktop, leaving the whole item closes it.
-    li.addEventListener("mouseenter", function () {
-      if (window.innerWidth >= 900) openThis();
-    });
-    li.addEventListener("mouseleave", function () {
-      if (window.innerWidth >= 900) closeThis();
-    });
-
-    // Keyboard / touch: clicking the trigger toggles instead of navigating away immediately.
+    // Click-only toggle (desktop and touch alike). Deliberately NOT hover-based:
+    // mouseenter can fire from the cursor merely resting/settling over a nav item
+    // right after page load, with no real mouse movement from the visitor, which
+    // made dropdowns appear "stuck open" on landing. A click is always explicit.
     trigger.addEventListener("click", function (e) {
       if (window.innerWidth >= 900) {
         var isOpen = li.classList.contains("open");
-        if (!isOpen) {
+        if (isOpen) {
+          // Already open: let this click follow the link normally (e.g. to the Services overview page).
+          closeThis();
+        } else {
+          // First click just reveals the submenu instead of navigating away.
           e.preventDefault();
           openThis();
         }
