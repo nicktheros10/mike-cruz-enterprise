@@ -22,6 +22,7 @@ const SITE = {
   gbpUrl: "#", // PLACEHOLDER: Google Business Profile review link
   mapEmbed: "#", // PLACEHOLDER: Google Maps embed src
   formEndpoint: "#demo-mode", // PLACEHOLDER: Formspree/Web3Forms endpoint
+  assetVersion: "3", // bump this on every rebuild to bust browser caches on css/js
 };
 
 // Towns served — each needs genuinely unique local copy

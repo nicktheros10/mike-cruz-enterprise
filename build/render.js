@@ -1,5 +1,9 @@
 const { SITE, AREAS, SERVICES } = require("./data");
 
+// Cache-busting suffix for css/js so a rebuild always invalidates browser caches
+// instead of depending on the viewer to hard-refresh. Bump ASSET_VERSION in data.js.
+const ASSET_VERSION = SITE.assetVersion;
+
 // rel: relative path prefix from current page to site root, e.g. "" for root pages, "../" for one level deep
 function esc(s) { return String(s); }
 
@@ -23,7 +27,7 @@ function headBlock({ title, description, canonicalPath, rel, ogImage = "assets/o
   <meta name="twitter:description" content="${description}" />
   <meta name="theme-color" content="#0f1b2d" />
   <link rel="icon" href="${rel}assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="${rel}css/style.css" />`;
+  <link rel="stylesheet" href="${rel}css/style.css?v=${ASSET_VERSION}" />`;
 }
 
 function navBlock(rel) {
@@ -107,7 +111,7 @@ function footerBlock(rel) {
     <a class="sticky-btn sticky-call" href="${SITE.phoneHref}">Call ${SITE.phone}</a>
     <a class="sticky-btn sticky-quote" href="${rel}contact.html">Get a Quote</a>
   </div>
-  <script src="${rel}js/main.js"></script>`;
+  <script src="${rel}js/main.js?v=${ASSET_VERSION}"></script>`;
 }
 
 function breadcrumbSchema(items) {
