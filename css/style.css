@@ -106,21 +106,21 @@ body:not(.hero-dark-context) .btn-secondary { border-color: var(--navy); color: 
 .primary-nav .nav-cta { color: var(--amber); font-weight: 700; }
 .primary-nav .sub-nav { display: block; background: rgba(0,0,0,0.2); }
 .primary-nav .sub-nav a { padding-left: 2rem; font-size: 0.92rem; }
-.primary-nav .has-sub > a::after { content: " \\25BE"; }
+.primary-nav .has-sub > a::after { content: "\25BE"; margin-left: 0.3rem; font-size: 0.7em; }
 
 @media (min-width: 900px) {
   .header-inner { flex-wrap: nowrap; padding: 0.7rem 1.5rem; }
   .nav-toggle { display: none; }
   .primary-nav { order: 2; width: auto; flex: 1; }
-  .primary-nav ul { display: flex !important; flex-direction: row; background: transparent; flex-wrap: wrap; justify-content: center; }
+  .primary-nav ul { display: flex !important; flex-direction: row; background: transparent; flex-wrap: wrap; justify-content: center; gap: 0.25rem; }
   .primary-nav li { border-top: none; position: relative; }
   .primary-nav a { padding: 0.6rem 0.75rem; font-size: 0.92rem; }
   .primary-nav .sub-nav {
     display: none; position: absolute; top: 100%; left: 0; min-width: 220px;
     background: var(--navy-dark); box-shadow: 0 8px 20px rgba(0,0,0,0.3); border-radius: 6px; padding: 0.3rem 0; z-index: 50;
   }
-  .primary-nav .has-sub:hover .sub-nav,
-  .primary-nav .has-sub:focus-within .sub-nav { display: block; }
+  /* Opened only via JS (main.js), which also guarantees just one submenu is open at a time */
+  .primary-nav .has-sub.open .sub-nav { display: block; }
   .primary-nav .sub-nav a { padding: 0.6rem 1rem; }
   .header-call { order: 3; }
 }
