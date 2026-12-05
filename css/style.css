@@ -73,56 +73,57 @@ body:not(.hero-dark-context) .btn-secondary { border-color: var(--navy); color: 
 }
 .header-inner {
   max-width: var(--max-width); margin: 0 auto;
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 0.6rem 1rem; gap: 0.75rem;
+  display: flex; align-items: center; flex-wrap: wrap;
+  padding: 0.75rem 1rem; gap: 0.75rem 1rem;
 }
-.brand { display: flex; flex-direction: column; color: var(--white); line-height: 1.1; }
-.brand-name { font-weight: 800; font-size: 1.05rem; }
-.brand-tag { font-size: 0.72rem; color: var(--amber); text-transform: uppercase; letter-spacing: 0.04em; }
+.brand { display: flex; flex-direction: column; color: var(--white); line-height: 1.2; order: 1; margin-right: auto; }
+.brand-name { font-weight: 800; font-size: 1.1rem; }
+.brand-tag { font-size: 0.72rem; color: var(--amber); text-transform: uppercase; letter-spacing: 0.04em; margin-top: 0.15rem; }
+
+/* The header's call button is desktop-only: on mobile the sticky bottom bar
+   already gives a full-width Call button, so showing it here too was the
+   main cause of the cramped mobile header. */
 .header-call {
+  display: none;
   color: var(--white); font-weight: 700; white-space: nowrap; font-size: 0.95rem;
   padding: 0.5rem 0.6rem; border: 2px solid var(--amber); border-radius: var(--radius);
-  min-height: 44px; display: inline-flex; align-items: center;
+  min-height: 44px; align-items: center;
 }
 .header-call:hover { background: var(--amber); color: var(--navy-dark); text-decoration: none; }
 
 .nav-toggle {
-  display: flex; flex-direction: column; justify-content: center; gap: 5px;
-  width: 44px; height: 44px; background: transparent; border: 2px solid var(--amber);
-  border-radius: 6px; cursor: pointer; order: 3;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+  width: 48px; height: 48px; flex: 0 0 48px; background: transparent; border: 2px solid var(--amber);
+  border-radius: 8px; cursor: pointer; order: 2;
 }
-.nav-toggle span { display: block; width: 22px; height: 2px; background: var(--white); margin: 0 auto; }
+.nav-toggle span { display: block; width: 24px; height: 3px; border-radius: 2px; background: var(--white); }
 
-.primary-nav { position: static; order: 4; width: 100%; }
+.primary-nav { order: 3; flex: 1 1 100%; }
 .primary-nav ul {
-  list-style: none; margin: 0; padding: 0;
+  list-style: none; margin: 0; padding: 0.5rem 0;
   display: none; flex-direction: column;
   background: var(--navy-dark);
+  border-radius: var(--radius);
 }
 .primary-nav.open ul { display: flex; }
-.primary-nav li { border-top: 1px solid rgba(255,255,255,0.1); }
-.primary-nav a { display: block; padding: 0.9rem 1rem; color: var(--white); min-height: 48px; }
-.primary-nav a:hover, .primary-nav a:focus { background: rgba(255,255,255,0.06); text-decoration: none; }
+.primary-nav li { border-top: 1px solid rgba(255,255,255,0.12); }
+.primary-nav li:first-child { border-top: none; }
+.primary-nav a {
+  display: block; padding: 1rem 1.25rem; color: var(--white);
+  min-height: 48px; font-size: 1.05rem;
+}
+.primary-nav a:hover, .primary-nav a:focus { background: rgba(255,255,255,0.08); text-decoration: none; }
 .primary-nav .nav-cta { color: var(--amber); font-weight: 700; }
-.primary-nav .sub-nav { display: block; background: rgba(0,0,0,0.2); }
-.primary-nav .sub-nav a { padding-left: 2rem; font-size: 0.92rem; }
-.primary-nav .has-sub > a::after { content: "\25BE"; margin-left: 0.3rem; font-size: 0.7em; }
 
 @media (min-width: 900px) {
   .header-inner { flex-wrap: nowrap; padding: 0.7rem 1.5rem; }
   .nav-toggle { display: none; }
-  .primary-nav { order: 2; width: auto; flex: 1; }
-  .primary-nav ul { display: flex !important; flex-direction: row; background: transparent; flex-wrap: wrap; justify-content: center; gap: 0.25rem; }
-  .primary-nav li { border-top: none; position: relative; }
-  .primary-nav a { padding: 0.6rem 0.75rem; font-size: 0.92rem; }
-  .primary-nav .sub-nav {
-    display: none; position: absolute; top: 100%; left: 0; min-width: 220px;
-    background: var(--navy-dark); box-shadow: 0 8px 20px rgba(0,0,0,0.3); border-radius: 6px; padding: 0.3rem 0; z-index: 50;
-  }
-  /* Opened only via JS (main.js), which also guarantees just one submenu is open at a time */
-  .primary-nav .has-sub.open .sub-nav { display: block; }
-  .primary-nav .sub-nav a { padding: 0.6rem 1rem; }
-  .header-call { order: 3; }
+  .brand { margin-right: 0; order: 1; }
+  .primary-nav { order: 2; flex: 1 1 auto; }
+  .primary-nav ul { display: flex !important; flex-direction: row; background: transparent; flex-wrap: wrap; justify-content: center; gap: 0.25rem; padding: 0; }
+  .primary-nav li { border-top: none; }
+  .primary-nav a { padding: 0.6rem 0.75rem; font-size: 0.92rem; min-height: auto; }
+  .header-call { display: inline-flex; order: 3; }
 }
 
 /* Hero */
