@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /
+
+# DEMO SITE — this robots.txt blocks all crawling while in demo mode.
+# At launch: change "Disallow: /" to "Allow: /" and update the Sitemap URL to the real domain.
+Sitemap: https://www.example.com/sitemap.xml
