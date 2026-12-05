@@ -1,10 +1,10 @@
-// Central content data for Mike Cruz Enterprise site
+// Central content data for Mike site
 // PLACEHOLDER_DOMAIN is swapped at launch (see README placeholders list)
 const SITE = {
   domain: "https://www.example.com", // PLACEHOLDER: real domain goes here at launch
   basePath: "/mike-cruz-enterprise", // GitHub Pages subpath (repo name). Change to "" on custom domain.
   name: "Mike Cruz Enterprise",
-  shortName: "Mike Cruz Enterprise",
+  shortName: "Mike",
   phone: "704-807-8360",
   phoneHref: "tel:+17048078360",
   email: "cruzenterprisehc@gmail.com",
@@ -22,7 +22,7 @@ const SITE = {
   gbpUrl: "#", // PLACEHOLDER: Google Business Profile review link
   mapEmbed: "#", // PLACEHOLDER: Google Maps embed src
   formEndpoint: "#demo-mode", // PLACEHOLDER: Formspree/Web3Forms endpoint
-  assetVersion: "4", // bump this on every rebuild to bust browser caches on css/js
+  assetVersion: "5", // bump this on every rebuild to bust browser caches on css/js
 };
 
 // Towns served — each needs genuinely unique local copy
@@ -33,7 +33,7 @@ const AREAS = [
     h1: "Handyman in Mint Hill, NC",
     title: "Handyman in Mint Hill, NC | Mike Cruz Enterprise",
     metaDescription: "Trusted handyman in Mint Hill, NC. Bathroom & kitchen remodeling, LVP flooring, drywall repair & more. Fair prices, insured, fast response. Call today.",
-    intro: "Mike Cruz Enterprise is based right here in Mint Hill, which means your project gets a neighbor's attention, not a stranger's. From the brick-front neighborhoods off Lawyers Road to the newer construction near Bain Elementary and the Mint Hill Village shops, we know this town's homes — their crawl spaces, their builder-grade bathrooms, and the little quirks that come with a mix of older ranch homes and newer builds.",
+    intro: "Mike is based right here in Mint Hill, which means your project gets a neighbor's attention, not a stranger's. From the brick-front neighborhoods off Lawyers Road to the newer construction near Bain Elementary and the Mint Hill Village shops, we know this town's homes — their crawl spaces, their builder-grade bathrooms, and the little quirks that come with a mix of older ranch homes and newer builds.",
     local: [
       "Mint Hill has grown fast over the last decade, and a lot of that growth means homes built in the 1990s and 2000s are now due for updates — think dated laminate counters, worn carpet that's ready for LVP, and builder-grade drywall that's starting to show cracks near doorways.",
       "We regularly work in neighborhoods like Clear Run, Bain Crossing, Mint Hill Crossing, and the established streets near Idlewild Road and Fairview Road, handling everything from a leaky bathroom faucet to a full kitchen remodel.",
@@ -174,7 +174,7 @@ const SERVICES = [
     heroKeyword: "bathroom remodel Mint Hill",
     body: [
       { h2: "Bathroom Remodeling Done Right", p: [
-        "Your bathroom gets used every single day, so when something's off — a vanity that's seen better days, tile that's cracking, or a shower that just doesn't work for your family anymore — it wears on you fast. Mike Cruz Enterprise handles bathroom remodeling and repair throughout Mint Hill, Charlotte, Matthews, and Waxhaw, from small fixes to complete renovations.",
+        "Your bathroom gets used every single day, so when something's off — a vanity that's seen better days, tile that's cracking, or a shower that just doesn't work for your family anymore — it wears on you fast. Mike handles bathroom remodeling and repair throughout Mint Hill, Charlotte, Matthews, and Waxhaw, from small fixes to complete renovations.",
         "We've worked on everything from powder rooms that just need a fresh vanity and lighting update to full master bathroom remodels with new tile showers, soaking tubs, and custom storage. Whatever scale you're working with, we start with a clear conversation about what you want the space to do for you, then build a plan around your budget."
       ]},
       { h2: "What a Bathroom Remodel Can Include", p: [
@@ -205,7 +205,7 @@ const SERVICES = [
     heroKeyword: "kitchen remodel Charlotte NC",
     body: [
       { h2: "Kitchen Remodeling That Fits Your Life", p: [
-        "A kitchen remodel is one of the biggest investments you can make in your home, and it's also one of the most used rooms in the house. Mike Cruz Enterprise approaches every kitchen remodel in Charlotte, Mint Hill, and the surrounding area with the same question: how will this space actually work for the people who use it every day?",
+        "A kitchen remodel is one of the biggest investments you can make in your home, and it's also one of the most used rooms in the house. Mike approaches every kitchen remodel in Charlotte, Mint Hill, and the surrounding area with the same question: how will this space actually work for the people who use it every day?",
         "We handle everything from cabinet refacing and countertop replacement to full layout changes that open up a cramped kitchen. If you're not sure whether you need a full remodel or just a few targeted upgrades, we'll walk through your space with you and give an honest recommendation."
       ]},
       { h2: "What We Cover in a Kitchen Project", p: [
@@ -235,7 +235,7 @@ const SERVICES = [
     heroKeyword: "LVP flooring installation Charlotte",
     body: [
       { h2: "Flooring That Holds Up", p: [
-        "Flooring takes more daily abuse than almost anything else in your home — foot traffic, pets, spills, furniture, kids. Mike Cruz Enterprise installs flooring throughout Mint Hill, Charlotte, and Matthews with a focus on getting the prep work right, because that's what determines whether a floor lasts five years or twenty.",
+        "Flooring takes more daily abuse than almost anything else in your home — foot traffic, pets, spills, furniture, kids. Mike installs flooring throughout Mint Hill, Charlotte, and Matthews with a focus on getting the prep work right, because that's what determines whether a floor lasts five years or twenty.",
         "Luxury vinyl plank (LVP) has become one of the most requested flooring options we install, and for good reason — it's water-resistant, scratch-resistant, looks like real wood, and holds up well in kitchens, bathrooms, and high-traffic living areas where hardwood or carpet would struggle."
       ]},
       { h2: "LVP Flooring Installation", p: [
@@ -264,7 +264,7 @@ const SERVICES = [
     heroKeyword: "drywall repair Matthews NC",
     body: [
       { h2: "Drywall Work That Blends In", p: [
-        "Bad drywall repair is easy to spot — mismatched texture, visible seams, a patch that's slightly the wrong shade once painted. Good drywall repair should be invisible. Mike Cruz Enterprise handles drywall installation, repair, and finishing throughout Matthews, Mint Hill, and Charlotte with an eye toward matching existing texture so repairs blend seamlessly into the wall or ceiling around them.",
+        "Bad drywall repair is easy to spot — mismatched texture, visible seams, a patch that's slightly the wrong shade once painted. Good drywall repair should be invisible. Mike handles drywall installation, repair, and finishing throughout Matthews, Mint Hill, and Charlotte with an eye toward matching existing texture so repairs blend seamlessly into the wall or ceiling around them.",
         "Whether you're dealing with a single doorknob-sized hole or finishing out an entire room after a renovation, we bring the same care to matching texture, feathering edges, and prepping the surface for paint."
       ]},
       { h2: "What We Handle", p: [
@@ -294,7 +294,7 @@ const SERVICES = [
     heroKeyword: "affordable handyman near me",
     body: [
       { h2: "No Job Too Small", p: [
-        "Every home collects a running list of small repairs — a door that sticks, a faucet that drips, a fence board that's come loose, a ceiling fan that wobbles. These jobs rarely feel urgent on their own, but they pile up fast, and finding someone reliable to handle them all in one visit can be harder than the repairs themselves. That's exactly where Mike Cruz Enterprise comes in for homeowners across Mint Hill, Charlotte, Matthews, and Waxhaw.",
+        "Every home collects a running list of small repairs — a door that sticks, a faucet that drips, a fence board that's come loose, a ceiling fan that wobbles. These jobs rarely feel urgent on their own, but they pile up fast, and finding someone reliable to handle them all in one visit can be harder than the repairs themselves. That's exactly where Mike comes in for homeowners across Mint Hill, Charlotte, Matthews, and Waxhaw.",
         "We treat a five-item punch list with the same professionalism as a bigger remodel — show up on time, do the work right, and charge a fair price for what was actually done."
       ]},
       { h2: "Typical Handyman Jobs We Handle", p: [
@@ -324,7 +324,7 @@ const SERVICES = [
     heroKeyword: "home remodeling Mint Hill NC",
     body: [
       { h2: "Remodeling Projects, Planned and Executed Well", p: [
-        "Some projects are bigger than a single room — a basement finish, a multi-room flooring replacement, an addition, or a combination of bathroom, kitchen, and drywall work happening at once. Mike Cruz Enterprise takes on larger remodeling and renovation projects throughout Mint Hill, Charlotte, Matthews, and Waxhaw, bringing the same hands-on approach to a multi-week project as we would to a single afternoon repair.",
+        "Some projects are bigger than a single room — a basement finish, a multi-room flooring replacement, an addition, or a combination of bathroom, kitchen, and drywall work happening at once. Mike takes on larger remodeling and renovation projects throughout Mint Hill, Charlotte, Matthews, and Waxhaw, bringing the same hands-on approach to a multi-week project as we would to a single afternoon repair.",
         "What sets a larger remodel apart is planning: sequencing trades correctly, ordering materials with enough lead time, and keeping you informed at every stage so there are no surprises about cost or timeline."
       ]},
       { h2: "Types of Larger Projects We Take On", p: [
@@ -354,7 +354,7 @@ const SERVICES = [
     heroKeyword: "home repair Mint Hill NC",
     body: [
       { h2: "If It's Not Listed, Just Ask", p: [
-        "Home repair rarely sorts itself neatly into categories. Maybe your project touches a little bit of drywall, a little bit of flooring, and a fixture that needs replacing, all in the same afternoon. Mike Cruz Enterprise handles a wide range of home repair and improvement work across Mint Hill, Charlotte, Matthews, and Waxhaw beyond the specific services listed on our site — and if you're not sure whether we cover something, the easiest move is to just ask.",
+        "Home repair rarely sorts itself neatly into categories. Maybe your project touches a little bit of drywall, a little bit of flooring, and a fixture that needs replacing, all in the same afternoon. Mike handles a wide range of home repair and improvement work across Mint Hill, Charlotte, Matthews, and Waxhaw beyond the specific services listed on our site — and if you're not sure whether we cover something, the easiest move is to just ask.",
         "We'd rather have a quick conversation about your project than have you assume it's out of scope and go without getting it fixed."
       ]},
       { h2: "Examples of Work That Falls Here", p: [

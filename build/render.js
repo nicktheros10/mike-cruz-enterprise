@@ -44,18 +44,7 @@ function navBlock(rel) {
       <nav class="primary-nav" id="primaryNav">
         <ul>
           <li><a href="${rel}index.html">Home</a></li>
-          <li class="has-sub">
-            <a href="${rel}services/index.html">Services</a>
-            <ul class="sub-nav">
-              ${SERVICES.map(s => `<li><a href="${rel}services/${s.slug}.html">${s.name}</a></li>`).join("\n              ")}
-            </ul>
-          </li>
-          <li class="has-sub">
-            <a href="${rel}areas/mint-hill-nc.html">Service Area</a>
-            <ul class="sub-nav">
-              ${AREAS.map(a => `<li><a href="${rel}areas/${a.slug}.html">${a.name}, NC</a></li>`).join("\n              ")}
-            </ul>
-          </li>
+          <li><a href="${rel}services/index.html">Services</a></li>
           <li><a href="${rel}about.html">About Mike</a></li>
           <li><a href="${rel}gallery.html">Gallery</a></li>
           <li><a href="${rel}testimonials.html">Testimonials</a></li>

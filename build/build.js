@@ -29,7 +29,7 @@ function homePage() {
 
     <section class="section services-overview">
       <h2>Handyman Services in Mint Hill, NC and Beyond</h2>
-      <p class="section-lede">From a leaky faucet to a full remodel, Mike Cruz Enterprise handles the work homeowners across the Charlotte area actually need done.</p>
+      <p class="section-lede">From a leaky faucet to a full remodel, Mike handles the work homeowners across the Charlotte area actually need done.</p>
       <div class="card-grid">
         ${SERVICES.map(s => `<a class="service-card" href="services/${s.slug}.html">
           <h3>${s.name}</h3>
@@ -40,21 +40,13 @@ function homePage() {
     </section>
 
     <section class="section why-us">
-      <h2>Why Homeowners Choose Mike Cruz Enterprise</h2>
+      <h2>Why Homeowners Choose Mike</h2>
       <div class="why-grid">
         <div class="why-item"><h3>Experienced &amp; Skilled</h3><p>Years of hands-on experience across the trades mean your project is handled by someone who's seen it before and knows how to do it right.</p></div>
         <div class="why-item"><h3>Fair, Honest Pricing</h3><p>Quality workmanship at prices that make sense &mdash; no inflated quotes, no surprise charges.</p></div>
-        <div class="why-item"><h3>Fully Insured</h3><p>Work with confidence knowing Mike Cruz Enterprise is fully insured on every job.</p></div>
+        <div class="why-item"><h3>Fully Insured</h3><p>Work with confidence knowing Mike is fully insured on every job.</p></div>
         <div class="why-item"><h3>Responsive &amp; Reliable</h3><p>Calls get returned. Appointments get kept. That's why customers come back and send their friends.</p></div>
       </div>
-    </section>
-
-    <section class="section service-area-preview">
-      <h2>Proudly Serving Mint Hill and the Surrounding Area</h2>
-      <p>Based in Mint Hill, NC, we serve homeowners throughout Charlotte, Matthews, Waxhaw, Indian Trail, Stallings, Monroe, Weddington, and Harrisburg.</p>
-      <ul class="area-pill-list">
-        ${AREAS.map(a => `<li><a href="areas/${a.slug}.html">${a.name}, NC</a></li>`).join("\n        ")}
-      </ul>
     </section>
 
     <section class="section testimonials-preview">
@@ -97,7 +89,7 @@ function aboutPage() {
       <p>Mike Cruz has spent years working across the trades &mdash; bathrooms, kitchens, flooring, drywall, and the hundred small repairs that keep a home running smoothly. [PLACEHOLDER: add exact years of experience] of hands-on work means he's seen just about every version of a home repair problem, and he brings that experience to every job, whether it's a loose doorknob or a full remodel.</p>
       <p>What customers notice first isn't just the quality of the work &mdash; it's that Mike answers the phone, shows up when he says he will, and tells you the truth about what a project actually needs. No inflated estimates, no disappearing after the deposit, no guesswork. Just straightforward, dependable work at a fair price.</p>
       <h2>Professional, Insured, and Easy to Work With</h2>
-      <p>Mike Cruz Enterprise is fully insured, so homeowners throughout Mint Hill, Charlotte, Matthews, and Waxhaw can hire with confidence. Beyond the paperwork, Mike treats every home like it's his own &mdash; protecting floors and furniture during work, cleaning up thoroughly, and communicating clearly if anything changes along the way.</p>
+      <p>Mike is fully insured, so homeowners throughout Mint Hill, Charlotte, Matthews, and Waxhaw can hire with confidence. Beyond the paperwork, Mike treats every home like it's his own &mdash; protecting floors and furniture during work, cleaning up thoroughly, and communicating clearly if anything changes along the way.</p>
       <p>Customers come back for repeat projects and refer Mike to friends and neighbors because the experience is consistent every time: fair pricing, quality workmanship, and a job that's actually done right the first time.</p>
       <h2>Why "Done Right" Matters</h2>
       <p>A lot of home repair problems come from shortcuts &mdash; a patch that doesn't match, a floor installed without proper prep, a fixture swapped without checking what's behind it. Mike's approach is the opposite: take the time to do it correctly so you're not calling someone back out in six months for the same problem.</p>
@@ -142,7 +134,7 @@ function galleryPage() {
   `;
   write("gallery.html", page({
     rel, title: "Project Gallery | Mike Cruz Enterprise | Mint Hill NC Handyman",
-    description: "Browse before-and-after photos of bathroom, kitchen, flooring, and drywall projects completed by Mike Cruz Enterprise in the Charlotte area.",
+    description: "Browse before-and-after photos of bathroom, kitchen, flooring, and drywall projects completed by Mike in the Charlotte area.",
     canonicalPath: "/gallery.html",
     breadcrumbs: [{ name: "Home", path: "/" }, { name: "Gallery", path: "/gallery.html" }],
     content
@@ -168,14 +160,14 @@ function testimonialsPage() {
       </div>
       <div class="cta-box">
         <h3>Leave Mike a Review</h3>
-        <p>If Mike Cruz Enterprise has helped with a project at your home, we'd love for you to share your experience.</p>
+        <p>If Mike has helped with a project at your home, we'd love for you to share your experience.</p>
         <a class="btn btn-secondary" href="${SITE.gbpUrl}">Leave us a Google review &rarr; <span class="placeholder-tag">[PLACEHOLDER link]</span></a>
       </div>
     </section>
   `;
   write("testimonials.html", page({
     rel, title: "Customer Testimonials | Mike Cruz Enterprise | Mint Hill NC",
-    description: "See what customers in Mint Hill, Charlotte, and Matthews NC say about working with Mike Cruz Enterprise for handyman and remodeling projects.",
+    description: "See what customers in Mint Hill, Charlotte, and Matthews NC say about working with Mike for handyman and remodeling projects.",
     canonicalPath: "/testimonials.html",
     breadcrumbs: [{ name: "Home", path: "/" }, { name: "Testimonials", path: "/testimonials.html" }],
     content
@@ -184,7 +176,7 @@ function testimonialsPage() {
 
 // ---------- FAQ ----------
 const FAQS = [
-  { q: "What services does Mike Cruz Enterprise offer?", a: "We handle bathroom and kitchen remodeling and repair, flooring installation including LVP (luxury vinyl plank), drywall installation and repair, general handyman and small repair jobs, larger remodeling and renovation projects, and other home repair and improvement work. If you don't see your project listed, just ask — we probably handle it." },
+  { q: "What services does Mike offer?", a: "We handle bathroom and kitchen remodeling and repair, flooring installation including LVP (luxury vinyl plank), drywall installation and repair, general handyman and small repair jobs, larger remodeling and renovation projects, and other home repair and improvement work. If you don't see your project listed, just ask — we probably handle it." },
   { q: "What areas do you serve?", a: "We're based in Mint Hill, NC and serve Charlotte, Matthews, Waxhaw, Indian Trail, Stallings, Monroe, Weddington, Harrisburg, and the surrounding communities." },
   { q: "How do I get a quote?", a: "Call us at " + SITE.phone + ", email " + SITE.email + ", or fill out the quote request form on our Contact page. Tell us a bit about the project and we'll follow up quickly." },
   { q: "Is the quote free?", a: "Yes. Quotes are free with no obligation. We'll look at what you need done and give you an honest, fair price before any work begins." },
@@ -194,7 +186,7 @@ const FAQS = [
   { q: "What flooring materials do you work with, including LVP?", a: "We install and repair luxury vinyl plank (LVP), laminate, and tile flooring, and we can also repair existing hardwood and subfloor issues. LVP is especially popular for its durability and water resistance in kitchens and bathrooms." },
   { q: "How does pricing work?", a: "We provide a clear, itemized quote before work begins based on the scope of your project. We aim for fair, affordable pricing and we'll explain what's included so there are no surprises." },
   { q: "What payment methods do you accept?", a: "[PLACEHOLDER: list accepted payment methods — e.g. cash, check, card, Venmo/Zelle — once finalized]." },
-  { q: "Are you insured?", a: "Yes, Mike Cruz Enterprise is fully insured." },
+  { q: "Are you insured?", a: "Yes, Mike is fully insured." },
   { q: "How do I schedule a project?", a: "Reach out by phone, email, or the quote form on our Contact page. We'll set up a time to look at the project, provide a quote, and schedule the work around your availability." },
   { q: "What are your business hours?", a: "We're open Monday through Saturday, 8:00 AM to 5:00 PM. We're closed on Sundays." },
   { q: "Do you provide your own materials, or do I need to buy them?", a: "We can supply materials as part of the project quote, or work with materials you've already purchased — whichever works better for your budget and timeline. Just let us know your preference when requesting a quote." },
@@ -316,7 +308,7 @@ function notFoundPage() {
   `;
   write("404.html", page({
     rel, title: "Page Not Found | Mike Cruz Enterprise",
-    description: "The page you're looking for couldn't be found. Return to the Mike Cruz Enterprise homepage or request a free handyman quote.",
+    description: "The page you're looking for couldn't be found. Return to the Mike homepage or request a free handyman quote.",
     canonicalPath: "/404.html",
     content
   }));
@@ -347,7 +339,7 @@ function servicesIndexPage() {
   `;
   write("services/index.html", page({
     rel, title: "Handyman & Remodeling Services | Mike Cruz Enterprise",
-    description: "Explore bathroom, kitchen, flooring, drywall, and remodeling services from Mike Cruz Enterprise, serving Mint Hill, Charlotte & Matthews NC.",
+    description: "Explore bathroom, kitchen, flooring, drywall, and remodeling services from Mike, serving Mint Hill, Charlotte & Matthews NC.",
     canonicalPath: "/services/index.html",
     breadcrumbs: [{ name: "Home", path: "/" }, { name: "Services", path: "/services/index.html" }],
     content
